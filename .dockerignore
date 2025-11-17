@@ -1,0 +1,13 @@
+# Arquivos ignorados pelo Git
+.git
+.gitignore
+
+# Pastas de dependências e build local
+node_modules
+.next
+out
+.turbo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
